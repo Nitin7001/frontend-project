@@ -1,0 +1,333 @@
+body{
+    margin: 0;
+    font-family: 'Heebo',sans-serif;
+}
+.container{
+    width: 1440px;
+    max-width: 90%;
+    margin: auto;
+}
+header{
+    height: 70px;
+    box-shadow:0px 1px 6px rgba(0, 0, 0, 0.1);
+}
+header section.logo{
+    font-size: 27px;
+}
+header nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+header nav ul li{
+    display: inline-block;
+    margin-right: 26px;
+}
+header .container{
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header nav ul li:last-of-type{
+    margin-right: 0;  
+}
+header nav ul li a{
+    color: #3f3f3f;
+    text-decoration: none;
+    font-size: 15px;
+}
+header nav ul li a:hover{
+    color:rgba(0, 170, 255, 0.344);
+}
+header section.logo span.bluedot{
+    background-color: rgba(0, 170, 255, 0.344);
+    height: 10px;
+    width: 10px;
+    display: inline-block;
+    vertical-align: middle;
+    border-radius: 6px;
+
+}
+section.hero{
+    width: 100%;
+    height: auto;
+    position: relative;
+}
+section.hero img{
+    height: auto;
+    width: 100%;
+}
+section.hero .hero-set{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 100%;
+    height: 100%;
+}
+section.hero  .hero-set .container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: auto;
+    height: 100%;
+}
+section.hero .hero-set h1{
+    font-weight: 1800;
+    font-size: 35px;
+    line-height: 56px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    line-height: 32px;
+   
+}
+section.hero .hero-set p{
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 28px;
+    margin-top: 0px;
+}
+section.hero .hero-set p, section.hero .hero-set h1{
+    color: white;
+    margin-top: 0px;
+    margin-bottom: 20px;
+    max-width: 495px; 
+} 
+section.hero .hero-set .container button{
+    width: 200px;
+    height: 50px;
+    background-color: rgb(0, 149, 255);
+    border-radius: 25px ;
+    border: 1px solid rgb(0, 149, 255);
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+section.hero .hero-set .container button:hover{
+    background-color: white;
+    border: 1px solid rgb(0, 149, 255);
+    color: rgb(0, 149, 255)
+}
+section.best-sellers{
+    padding-top: 90px;
+}
+section.best-sellers h2{
+    margin-top:0px;
+    margin-bottom: 30px;
+    font-size: 34px;
+    line-height: 42px;
+    text-align: center;
+    font-weight: 400;
+}
+section.best-sellers hr{
+    margin: auto;
+    width: 60px;
+    border: none;
+    height: 6px;
+    background-color:rgb(0, 149, 255);
+    margin-bottom: 76px;
+}
+section.best-sellers .product-slider .product{
+    border: 1px solid #DDDDDD;
+    border-radius: 8px;
+    margin: 0px 8px;
+    text-align: center;
+    width: 33%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+}
+section.best-sellers .product-slider .product.new::before{
+    content: "New";
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    padding: 5px 26px;
+    text-align: center;
+    color: white;
+    background-color: #614DC9;
+    border-radius: 16px;
+    font-weight: 700;
+    font-size: 14px;
+}
+section.best-sellers .product-slider .product .product-info{
+    margin-top: 50px;
+}
+section.best-sellers .product-slider .product img{
+    max-width: 100%;
+}
+section.best-sellers .product-slider .container{
+        display: flex;
+        justify-content: space-around;
+}
+section.best-sellers .product-slider .product h5{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 30px;
+    color: rgb(0, 149, 255);
+    margin-top: 0px;
+    margin-bottom: 10px;
+}
+section.best-sellers .product-slider .product h4{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 30px;
+    margin-top: 0px;
+    margin-bottom: 10px;
+}
+section.best-sellers .product-slider .product .price{
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 30px;
+    margin-top: 0px;
+    margin-bottom: 20px;
+    font-size: 16px;
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    flex-wrap: nowrap;
+}
+
+section.best-sellers .product-slider .product .price .normal-price{ 
+    font-size: 18px;
+    color: black;
+}
+section.best-sellers .product-slider .product .price .old-price{
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 30px;
+    margin-top: 0px;
+    margin-bottom: 20px;
+    font-size: 16px;
+    color: grey;
+    text-decoration: line-through 
+}
+section.best-sellers .product-slider .product .price .discounted-price{
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 30px;
+    margin: 0 10px;
+    line-height: 24px; 
+    font-size: 18px;
+    color: red;
+    font-weight: bold;
+}
+section.best-sellers .product-slider .product button{
+    height: 44px;
+    border: 1px solid #DDDDDD;
+    background-color: transparent;
+    border-radius: 25px;
+    width: 220px;
+    max-width: 100% ;
+    font-size: 16px;
+    line-height: 24px;
+    text-transform: uppercase;
+}
+section.newsletter{
+    background-color: #f5f5f5;
+    width: 950px;
+    max-width: 100%;
+    margin: 80px auto;
+    padding: 72px 0px;
+    text-align: center;
+}
+section.newsletter h3{
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 24px;
+    margin-top: 0px;
+    margin-bottom: 10px;
+}
+section.newsletter p{
+    font-size: 16px;
+    line-height: 24px;
+}
+section.newsletter input[type=email]{
+    width: 320px;
+    height: 48px;
+    border-radius: 25px 0 0 25px;
+    padding: 0px;
+    padding-left: 24px;
+}
+section.newsletter input[type=email]::placeholder{
+    color: #3e3e3e;
+
+
+}
+section.newsletter button[type=sumbit]{
+    background-color: #614DC9;
+    height: 48px;
+    border: 1px solid #614DC9;
+    border-radius: 0px 25px 25px 0px;
+    padding: 0 36px;
+    font-weight: 400px;
+    font-size: 14px;
+    line-height: 21px;
+    text-transform: uppercase;
+    color: white;
+}
+section.newsletter button[type=sumbit]:hover{
+    background-color: white;
+    border: 1px solid #000000;
+    color: #614DC9;
+    cursor: pointer;
+
+}
+footer{
+    background-color: #3e3e3e;
+    color: white;
+    padding: 60px 0px;
+}
+footer .container{
+    display: flex;
+    justify-content: space-between;
+    width: 950px;
+    max-width: 100%;
+}
+footer .container ul{
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+    width: 25%;
+}
+footer ul li.list-title{
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 26px;
+    margin-bottom: 20px;
+
+}
+footer ul li{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    margin-bottom: 10px;
+
+}
+footer ul li a{
+    color: white;
+    text-decoration: none;
+}
+footer ul li a:hover{
+    color: #33c6dd;
+}
+footer ul li:last-of-type{
+    margin-bottom: 0px;
+}
+section.copyright{
+    text-align: center;
+    color: white;
+    background-color: #2b2b2b;
+    padding: 18px 0px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 22px;
+    color: #e0e0e0;
+}
+
+
+
